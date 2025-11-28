@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Add custom fonts using @theme (Tailwind v4 method) */
+@theme {
+  --font-khmer: "Kantumruy Pro", sans-serif;
+  --font-latin: "Inter", sans-serif;
+}
